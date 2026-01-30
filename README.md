@@ -1,12 +1,12 @@
-# Logosum - Premium Streaming Platform
+# logo - Premium Streaming Platform
 
 A modern, responsive streaming platform built with React, TypeScript, and TailwindCSS. This application features a pixel-perfect implementation of the provided Figma design, showcasing a TV linking flow and a movie streaming home page.
 
-![Logosum Logo](./public/logo.svg)
+![logo Logo](./assets/Logo.svg)
 
 ## 🎯 Project Overview
 
-Logosum is a streaming platform that allows users to:
+logo is a streaming platform that allows users to:
 - Link their TV devices using QR codes or manual codes
 - Browse a curated collection of movies and shows
 - View featured content with detailed information
@@ -40,7 +40,7 @@ Logosum is a streaming platform that allows users to:
 ## 📁 Project Structure
 
 ```
-logosum-app/
+bakkaz/
 ├── src/
 │   ├── components/          # Reusable UI components
 │   │   ├── Logo.tsx        # Brand logo component
@@ -131,16 +131,11 @@ All tests follow best practices:
 - Node.js 18+ (recommended)
 - npm or yarn package manager
 
-### Installation
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/logosum-app.git
-cd logosum-app
+git clone https://github.com/onlyeugene/bakkaz-web-test.git
+cd bakkaz-web-test
 ```
 
 2. **Install dependencies**
-```bash
 npm install
 ```
 
@@ -180,8 +175,6 @@ The application uses local mock APIs for demonstration:
 ### Authentication
 ```typescript
 // Valid credentials for testing
-Email: test@logosum.tv
-Password: password123
 ```
 
 ### TV Linking
@@ -307,4 +300,4 @@ For questions about this assessment, please contact:
 
 ---
 
-**Built with ❤️ using React, TypeScript, and TailwindCSS**
+**Built using React, TypeScript, and TailwindCSS**
