@@ -11,7 +11,7 @@ const LinkTV: React.FC = () => {
   });
 
   useEffect(() => {
-    // Generate TV code on mount
+
     const generateCode = async () => {
       const code = await api.generateTVCode();
       setState((prev) => ({ ...prev, code }));

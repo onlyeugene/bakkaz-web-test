@@ -90,7 +90,7 @@ export const mockUser: User = {
   name: "John Doe",
 };
 
-// Simulated API calls with delays
+
 export const api = {
   login: async (
     email: string,

@@ -15,11 +15,9 @@ const FeaturedBanner: React.FC<FeaturedBannerProps> = ({ movie }) => {
           alt={movie.title}
           className="w-full h-full object-cover"
         />
-        {/* Subtle overlay on the poster if needed */}
         <div className="absolute inset-0 bg-black/10" />
       </div>
 
-      {/* RIGHT: DETAILS WITH BLURRED BACKGROUND */}
       <div className="flex-1 h-full relative border-l border-white/10 ">
         <div
           className="absolute inset-0 bg-cover bg-center"
@@ -45,7 +43,6 @@ const FeaturedBanner: React.FC<FeaturedBannerProps> = ({ movie }) => {
             <span>{movie.duration}</span>
           </div>
 
-          {/* Genres Row */}
           <div className="flex items-center gap-2 text-gray-300 text-sm italic">
             {movie.genre.join(" • ")}
           </div>
@@ -93,7 +90,7 @@ const FeaturedBanner: React.FC<FeaturedBannerProps> = ({ movie }) => {
           </div>
         </div>
 
-        {/* Creator Info (Bottom Right) */}
+
         {movie.creator && (
           <div className="absolute bottom-8 right-12 flex flex-col items-start gap-2 text-white/80">
             <span className="text-xs">Movie from:</span>

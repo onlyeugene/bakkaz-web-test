@@ -18,7 +18,7 @@ const Logo: React.FC<LogoProps> = ({ size = "md" }) => {
       <span className="text-[#A855F7] hover:text-[#D946EF] transition-colors cursor-pointer">
         logo
       </span>
-      {/* Small accent dot found in the mockup */}
+      
       <div className="flex gap-1 mt-[-2px]">
         <div className="w-1 h-1 rounded-full bg-[#D946EF]" />
         <div className="w-1 h-1 rounded-full bg-[#A855F7]" />
